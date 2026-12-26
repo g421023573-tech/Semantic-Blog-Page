@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A blog article about getting started with HTML5">
+    <title>My Tech Blog - Getting Started with HTML5</title>
+</head>
+<body>
+
+    <!-- TODO 1 & 2: Page Header and Navigation -->
+    <header>
+        <h1>My Tech Blog</h1>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Articles</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- TODO 3, 4 & 6: Main Content -->
+    <main>
+        <article>
+            <header>
+                <h2>Getting Started with HTML5</h2>
+                <p>By <strong>Jana Al-Agha</strong> |
+                    <time datetime="2026-12-26">December 26, 2026</time>
+                </p>
+            </header>
+
+            <p>HTML5 is used to build the structure of web pages.
+                It allows us to organize text, images, links, and videos
+                on a website.</p>
+
+            <h3>Why Use Semantic HTML?</h3>
+
+            <p>Semantic elements describe the purpose of each part
+                of a page. For example, we use the article element
+                for an independent piece of content and the aside
+                element for related information.</p>
+
+            <p>Using these elements makes the code easier to read
+                and helps assistive technologies understand the page.</p>
+
+            <!-- TODO 4: Figure with Image -->
+            <figure>
+                <img src="https://placehold.co/600x300?text=HTML5+Blog"
+                     alt="HTML5 blog illustration"
+                     width="600">
+                <figcaption>An illustration for the HTML5 blog article.</figcaption>
+            </figure>
+
+            <!-- TODO 6: Embedded YouTube Video -->
+            <h3>Video Tutorial</h3>
+            <iframe width="560" height="315"
+                    src="https://www.youtube.com/embed/UB1O30fR-EE"
+                    title="HTML Crash Course for Beginners"
+                    allowfullscreen>
+            </iframe>
+        </article>
+    </main>
+
+    <!-- TODO 5: Sidebar -->
+    <aside>
+        <section>
+            <h3>Related Articles</h3>
+            <ul>
+                <li><a href="#">CSS Flexbox Guide</a></li>
+                <li><a href="#">JavaScript Basics</a></li>
+                <li><a href="#">Responsive Design</a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>About the Author</h3>
+            <p>Jana is a student interested in web development
+                and learning new technologies.</p>
+        </section>
+    </aside>
+
+    <!-- TODO 7: Page Footer -->
+    <footer>
+        <address>
+            Contact: <a href="mailto:info@myblog.com">info@myblog.com</a>
+        </address>
+        <p>&copy; 2026 My Tech Blog. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
